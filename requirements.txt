@@ -1,0 +1,43 @@
+# ============================================================
+#  English ↔ Arabic Translator - Full GPU Requirements
+# Compatible with: Python 3.11.x + CUDA 12.1 + RTX GPUs
+# ============================================================
+
+# --- Core Utilities ---
+pip>=25.3
+setuptools
+wheel
+psutil
+tqdm
+
+# --- NVIDIA CUDA Runtime (for PyTorch GPU) ---
+nvidia-cublas-cu12==12.1.3.1
+nvidia-cuda-runtime-cu12==12.1.105
+nvidia-cudnn-cu12==9.1.1.17
+nvidia-cuda-nvrtc-cu12==12.9.86
+
+# --- Deep Learning Frameworks ---
+tensorflow==2.15.0         # TF 2.15 (CPU fallback, compatible with Keras 2.15)
+keras==2.15.0              # Required for loading legacy Seq2Seq models
+torch==2.5.1+cu121         # PyTorch GPU build
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+# --- NLP & Transformer Models ---
+transformers==4.45.2
+accelerate==0.33.0
+datasets>=3.0.1
+sacremoses==0.1.1
+sentencepiece==0.2.0
+protobuf==3.20.3
+pandas
+numpy
+
+# --- Gradio App Interface ---
+gradio==4.44.0
+
+# --- Evaluation & Visualization (BLEU, METEOR, ChrF, charts) ---
+evaluate
+sacrebleu
+nltk
+matplotlib
